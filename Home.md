@@ -8,5 +8,6 @@
 [djembe-0.1.0.zip](zip/djembe-0.1.0.zip)  
 [handpan-0.0.1.zip](zip/handpan-0.0.1.zip)  
 [paranku-0.0.1.zip](zip/paranku-0.0.1.zip)  
+[surdo-0.0.2.zip](zip/surdo-0.0.2.zip)  
 [tamborim-0.0.7.zip](zip/tamborim-0.0.7.zip)  
 [washboard-0.0.3.zip](zip/washboard-0.0.3.zip)  
