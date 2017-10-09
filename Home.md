@@ -12,7 +12,7 @@
 [kotsuzumi-0.0.1.zip](zip/kotsuzumi-0.0.1.zip)  
 [merengue_guiro-0.0.1.zip](zip/merengue_guiro-0.0.1.zip)  
 [paranku-0.0.1.zip](zip/paranku-0.0.1.zip)  
-[repinique-0.0.1.zip](zip/repinique-0.0.1.zip)  
+[repinique-0.0.2.zip](zip/repinique-0.0.2.zip)  
 [surdo-0.0.4.zip](zip/surdo-0.0.4.zip)  
 [tamborim-0.0.7.zip](zip/tamborim-0.0.7.zip)  
 [tambourine-0.0.5.zip](zip/tambourine-0.0.5.zip)  
