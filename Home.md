@@ -8,6 +8,7 @@
 [clave-0.0.5.zip](zip/clave-0.0.5.zip)  
 [cymbal-0.0.5.zip](zip/cymbal-0.0.5.zip)  
 [djembe-0.1.0.zip](zip/djembe-0.1.0.zip)  
+[floor_tom-0.0.1.zip](zip/floor_tom-0.0.1.zip)  
 [handpan-0.0.1.zip](zip/handpan-0.0.1.zip)  
 [kotsuzumi-0.0.1.zip](zip/kotsuzumi-0.0.1.zip)  
 [merengue_guiro-0.0.1.zip](zip/merengue_guiro-0.0.1.zip)  
