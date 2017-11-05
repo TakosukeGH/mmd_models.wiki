@@ -13,6 +13,7 @@
 [handpan-0.0.1.zip](zip/handpan-0.0.1.zip)  
 [kotsuzumi-0.0.1.zip](zip/kotsuzumi-0.0.1.zip)  
 [merengue_guiro-0.0.1.zip](zip/merengue_guiro-0.0.1.zip)  
+[other-0.0.1.zip](zip/other-0.0.1.zip)  
 [paranku-0.0.1.zip](zip/paranku-0.0.1.zip)  
 [repinique-0.0.2.zip](zip/repinique-0.0.2.zip)  
 [surdo-0.0.4.zip](zip/surdo-0.0.4.zip)  
