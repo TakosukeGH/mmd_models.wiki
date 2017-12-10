@@ -3,6 +3,7 @@
 ## zipダウンロードリンク
 
 [bike_horn-0.0.6.zip](zip/bike_horn-0.0.6.zip)  
+[bongos-0.0.1.zip](zip/bongos-0.0.1.zip)  
 [caixa-0.0.2.zip](zip/caixa-0.0.2.zip)  
 [cajon-0.0.2.zip](zip/cajon-0.0.2.zip)  
 [clave-0.0.5.zip](zip/clave-0.0.5.zip)  
