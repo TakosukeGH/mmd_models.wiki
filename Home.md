@@ -6,6 +6,7 @@
 [bongos-0.0.1.zip](zip/bongos-0.0.1.zip)  
 [caixa-0.0.2.zip](zip/caixa-0.0.2.zip)  
 [cajon-0.0.2.zip](zip/cajon-0.0.2.zip)  
+[cajon_pedal-0.0.1.zip](zip/cajon_pedal-0.0.1.zip)  
 [clave-0.0.5.zip](zip/clave-0.0.5.zip)  
 [cymbal-0.0.5.zip](zip/cymbal-0.0.5.zip)  
 [djembe-0.1.0.zip](zip/djembe-0.1.0.zip)  
